@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Draw-a-line: meet the ball</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="ui">
+    <div id="title">Draw-a-line: Make the ball meet the target</div>
+    <div id="controls">
+      <button id="resetBtn">Reset</button>
+      <button id="clearBtn">Clear Lines</button>
+      <label><input type="checkbox" id="pauseChk"> Pause</label>
+      <span id="status">Draw lines with mouse or touch. Drag to draw.</span>
+    </div>
+  </div>
+
+  <canvas id="game"></canvas>
+
+  <div id="overlay" class="hidden">
+    <div id="message">
+      <h1 id="resultText">You Win!</h1>
+      <button id="playAgain">Play Again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
